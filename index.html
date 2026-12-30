@@ -166,7 +166,7 @@ const NOM_BOUTIQUE = "ELCOM OPTIC";
 // "hint" = petite phrase d'aide sous le choix (facultative)
 const OPTIONS = [
   { key: "marque", icon: "🏷️", label: "Marque", def: "HP", wide: true, choices: [
-    { v: "HP" }, { v: "Dell" }, { v: "Lenovo" }, { v: "Asus" }, { v: "Acer" } ] },
+    { v: "HP" }, { v: "Dell" }, { v: "Lenovo" }] },
   { key: "cpu", icon: "⚙️", label: "Processeur", def: "Intel Core i5", choices: [
     { v: "Intel Core i3", hint: "Bureautique simple" },
     { v: "Intel Core i5", hint: "Travail et études" },
@@ -178,11 +178,11 @@ const OPTIONS = [
     { v: "10e génération", hint: "Travail, multitâche" },
     { v: "11e génération", hint: "Montage léger" },
     { v: "12e génération", hint: "Gros logiciels" } ] },
-  { key: "ram", icon: "🧠", label: "Mémoire RAM", def: "16 Go", choices: [
+  { key: "ram", icon: "🧠", label: "Mémoire RAM", def: "8 Go", choices: [
     { v: "8 Go",  hint: "Internet, Word, Excel" },
     { v: "16 Go", hint: "Plusieurs logiciels" },
     { v: "32 Go", hint: "Montage, design" } ] },
-  { key: "stockage", icon: "💾", label: "Stockage SSD", def: "512 Go", choices: [
+  { key: "stockage", icon: "💾", label: "Stockage SSD", def: "256 Go", choices: [
     { v: "256 Go", hint: "Documents" },
     { v: "512 Go", hint: "Documents et photos" },
     { v: "1 To",   hint: "Photos et vidéos" } ] },
